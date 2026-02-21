@@ -1,0 +1,47 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 0px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">How does nationwide service work for a single company?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We utilize a hub-and-spoke logistics model. While your point of contact is a centralized account manager, your equipment is dispatched from the closest regional facility to your site, ensuring local speed with national-grade oversight.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What factors influence the total cost of my rental?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Your quote is calculated based on the unit type, the length of the rental period, the delivery location’s accessibility, and the frequency of pump-outs. We provide all-inclusive pricing so you never face hidden environmental fees.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What is the "1/4 rule" regarding service frequency?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our internal standard is to service units before the waste tank reaches one-quarter capacity. This proactive approach prevents the buildup of gases and odors, ensuring the facility remains inviting for users even in high-heat environments.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Are your units compliant with the Americans with Disabilities Act (ADA)?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We maintain a large inventory of ADA-compliant units featuring reinforced grab bars, ground-level entry, and wide interior footprints. We recommend including these in every public layout to ensure total site inclusivity.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can you provide water and power for remote trailers?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. Many of our trailers and specialty units can be outfitted with solar power, onboard water tanks, and gas-powered heaters, allowing us to provide high-quality facilities even in areas without traditional utility hookups.</p>
+                <div class="callalooma mx-auto"><a href="tel:870-306-3280">Click Here To Call Us (870) 306-3280</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
